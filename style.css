@@ -1,0 +1,63 @@
+@font-face {
+     font-family:madjoe;
+     src: url(Madjoe.ttf);
+}
+.font{
+     font-family:madjoe;
+     font-size: 100px;
+     color: white;
+
+}
+
+body {
+     /* background-image: radial-gradient(circle, red, rgb(74, 0, 0), rgb(0, 0, 0)); */
+     background-image: url(grass.gif);
+     background-size: cover;
+     background-repeat: no-repeat;
+     width: 100vw;
+     height: 100vh;
+     margin:0px;
+      display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    flex-direction: column;
+    align-items: center;
+    /* background-color: black; */
+    height: 80vh;
+    width: 80vw;
+}
+.card {
+  margin: 10px;
+  background-color: #31383f;
+  color: white;
+  padding: 0 10px;
+}
+.button{
+     color:rgb(255, 0, 0);
+     padding: 10px;
+     background-color:rgb(61, 14, 14);
+     margin: 10px;
+     width: 15vw;
+     text-align:center;
+}
+.border-img1 {
+  border-top: 60px solid transparent;
+  border-bottom: 60px solid transparent;
+  padding: 15px;
+  border-image: url(vine.png) 250 round;
+  border-left:10px solid black;
+  border-right:10px solid black;
+}
+
+
+.border-side{
+     border-left: 60px solid black ;
+     padding: 15px;
+     border-image: url(dang.png) 250 round;
+}
